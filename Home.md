@@ -2,6 +2,7 @@ Welcome to the ADVANCED-BUSINESS wiki!
 ======================================
 
 
+Advanced  Business domain  is  invented  by  wilmix jemin j  at  year  2010. 
 
 A) What  is  Advanced Business? What  are  the  Types of Advanced Business?
 ==============================================================================
