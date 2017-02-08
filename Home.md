@@ -48,7 +48,7 @@ are  the  examples  for  External  Advanced Business..
 
 External  Business stands   for  prosperity ,high  security.
 
-
+External  Advanced Business  Technology  is DOTJWEBFRAMEWORK  which is  invented  by  wilmix jemin j.
 
 B) Internal  Advanced Business
 ===============================
