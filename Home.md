@@ -18,8 +18,8 @@ And  Advanced  Business  is much more  greater  than money".
 Which   is  invented  by  wilmix jemin j  at  year  2010 ,  as  the  Wisdom  of  God.
 
 
-How   the  word   Advanced  Business   is  formed?
-=====================================================
+How   the  word   Advanced  Business   is  formed? What  is  the  actual  meaning for  that?
+============================================================================================
 
 The  Word   ADVANCED BUSINESS   is   came   from  
 
